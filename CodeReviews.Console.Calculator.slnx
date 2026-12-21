@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CalculatorLibrary/CalculatorLibrary.csproj" />
+  <Project Path="Calculator/Calculator.csproj" />
+</Solution>
